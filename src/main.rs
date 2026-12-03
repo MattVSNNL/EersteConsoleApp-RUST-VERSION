@@ -1,3 +1,6 @@
+mod opdracht_1;
+
 fn main() {
-    println!("Hello, world!");
+    opdracht_1::start();
 }
+
