@@ -8,15 +8,13 @@ pub fn start(){
     println!("What is your age?");
     let age: i32 = read_number();
 
-    println!("Hello, {}. You're {} years old", name.trim(), age)
+    println!("Hello, {name}. You're {age} years old")
 }
 
 fn read_line() -> String {
     let mut input: String = String::new();
-
     io::stdin().read_line(&mut input).expect("Failed to read input");
-
-    input.trim().to_string()
+    return input.trim().to_string();
 }
 
 fn read_number() -> i32 {
